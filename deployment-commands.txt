@@ -1,0 +1,19 @@
+# أوامر النشر على السيرفر
+# قم بتشغيل هذه الأوامر بعد رفع الملفات
+
+# 1. الانتقال إلى مجلد التطبيق
+cd /opt/task-manager-app
+
+# 2. جعل السكريبتات قابلة للتنفيذ
+chmod +x deploy.sh
+chmod +x setup-server.sh
+
+# 3. تشغيل النشر
+./deploy.sh
+
+# 4. التحقق من حالة التطبيق
+docker-compose ps
+
+# 5. عرض السجلات
+docker-compose logs -f
+

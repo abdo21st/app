@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  task-manager-app:
+    build: .
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - app_data:/usr/share/nginx/html
+    networks:
+      - app_network
+
+  # إضافة قاعدة بيانات PostgreSQL (اختياري)
+  postgres:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: task_manager
+      POSTGRES_USER: task_user
+      POSTGRES_PASSWORD: secure_password_123
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - app_network
+
+  # إضافة Redis للتخزين المؤقت (اختياري)
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis_data:/data
+    networks:
+      - app_network
+
+volumes:
+  app_data:
+  postgres_data:
+  redis_data:
+
+networks:
+  app_network:
+    driver: bridge
+

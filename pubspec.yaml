@@ -1,0 +1,82 @@
+name: task_manager_app
+description: تطبيق إدارة المهام الذكي مع الذكاء الاصطناعي
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # إدارة الحالة
+  provider: ^6.1.1
+  
+  # قاعدة البيانات
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  path: ^1.8.3
+  
+  # واجهة المستخدم
+  cupertino_icons: ^1.0.6
+  flutter_localizations:
+    sdk: flutter
+  
+  # التقويم والتاريخ
+  table_calendar: ^3.0.9
+  intl: ^0.20.2
+  
+  # الصوت والكاميرا
+  speech_to_text: ^6.6.0
+  image_picker: ^1.0.4
+  permission_handler: ^11.0.1
+  
+  # تحليل الصور والتعرف على النص
+  google_mlkit_text_recognition: ^0.9.0
+  # google_mlkit_translation: ^0.9.0  # تم تعطيله مؤقتاً
+  
+  # الشبكة والموقع
+  http: ^1.1.2
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # الإشعارات
+  flutter_local_notifications: ^16.3.0
+  
+  # التخزين المحلي
+  shared_preferences: ^2.2.2
+  
+  # تحويل النص إلى كلام
+  flutter_tts: ^3.8.5
+  
+  # الرسوم البيانية
+  fl_chart: ^0.65.0
+  
+  # الأيقونات
+  font_awesome_flutter: ^10.6.0
+  
+  # إدارة الملفات
+  path_provider: ^2.1.1
+  
+  # تحليل اللغة الطبيعية
+  # nlp: ^0.0.1  # تم تعطيله مؤقتاً
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/sounds/
+  
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
+  #       - asset: assets/fonts/Cairo-Bold.ttf
+  #         weight: 700
